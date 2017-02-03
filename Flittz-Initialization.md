@@ -16,7 +16,7 @@ Indicates which version of the admin your data will go in. Options are:
 Tells the data collector what is the title and category of your article.  
 Example:  
 ```javascript
-    content: {
+content: {
     title: [where on your site the title is],
     category: [where on your site the category is]
 } 
