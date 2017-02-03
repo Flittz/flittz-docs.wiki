@@ -15,12 +15,12 @@ Indicates which version of the admin your data will go in. Options are:
 ##content
 Tells the data collector what is the title and category of your article.  
 Example:  
-
+```javascript
     content: {
-            title: [where on your site the title is],
-            category: [where on your site the category is]
-        } 
-
+    title: [where on your site the title is],
+    category: [where on your site the category is]
+} 
+```
 ##callbacks
 See events page for a list of all events you can register to.
 
