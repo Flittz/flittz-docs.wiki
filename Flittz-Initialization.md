@@ -89,7 +89,7 @@ Example:
 ```javascript
 cost: {
     display: '.25',
-    token: 'tokenvalue’
+    token: 'tokenvalue'
 }
 ```javascript
 
