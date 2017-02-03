@@ -10,6 +10,8 @@ Indicates which version of the admin your data will go in. Options are:
 * ‘preprod’ – used to mirror production and fix any bugs on production  
 * ‘prod’ – live version
 
+
+
 ##content
 Tells the data collector what is the title and category of your article.  
 Example:  
@@ -41,33 +43,34 @@ There are four types of user flows:
 Some layouts require options (labeled above) which will be an object with 2 parameters ‘container’ and ‘addMethod’. The container should be a jquery selector on where the UI should be added to. The ‘addMethod’ is either ‘append’ or ‘prepend’ which is how the UI will be added.  
 Example:  
 
-      layouts:{
-            notPurchased: {
-                type: 'inline',
-                options: {
-                    container: '#fz-inline-test',
-                    addMethod: 'append'
-                }
-            },
-            hasPurchased: {
-                type: 'panel',
-                options: {
-                    container: 'body',
-                    addMethod: 'append'
-                }
-            },
-            loggedOut: {
-                type: 'inline',
-                options: {
-                    container: '#fz-inline-test',
-                    addMethod: 'append'
-                }
-            },
-            auth: {
-                type: 'modal'
-            }
+```
+layouts:{
+    notPurchased: {
+        type: 'inline',
+        options: {
+            container: '#fz-inline-test',
+            addMethod: 'append'
         }
-
+    },
+    hasPurchased: {
+        type: 'panel',
+        options: {
+            container: 'body',
+            addMethod: 'append'
+        }
+    },
+    loggedOut: {
+        type: 'inline',
+        options: {
+            container: '#fz-inline-test',
+            addMethod: 'append'
+        }
+    },
+    auth: {
+        type: 'modal'
+    }
+}
+```
 
 ##logLevel
 This sets the level of debugging which will write to the console.  For initial testing we recommend to set this to ‘debug’ since this will give us the most information.  The levels below are described. Please note that choosing one level will also include all levels below it; for example ‘Info’ will also show ‘Warn’, ‘Error’ and ‘Fatal’.  
