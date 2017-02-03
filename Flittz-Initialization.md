@@ -86,9 +86,10 @@ If set to False Flittz will always show on your articles. If `silentMode` is tru
 ##cost
 This will override the default cost of your article, which comes from the admin. Varying this value will allow you to do split testing on your article cost. Note that this object has two properties: _display_ and _token_. Display is what the user will see and should always be in your currency. The token is the cost token we will provide to you.   
 Example:  
-
-    cost: {
-            display: '.25',
-            token: 'tokenvalue’
-        }`
+```javascript
+cost: {
+    display: '.25',
+    token: 'tokenvalue’
+}
+```javascript
 
