@@ -13,58 +13,58 @@ The third party paywall should listen to Flittz events that will tell whether us
 ##Displaying Flittz
 Any link or button you wish to bring Flittz out of silent mode should use the html tag attribute `data-fz-btn='smartAuth'`  
 
-##Flittz Initialization Example:  
-        mg2Flittz = Flittz.init({
-	                    content: {
-	                        title: $('.title-post h1').html(),
-				   category: 'sports'
-	                    }, 
-	                    layouts: {
-	                        notPurchased: {
-	                            type: 'modal',
-	                            options: {}
-	                        },
-	                        hasPurchased: {
-	                            type: 'panel',
-	                            options: {
-	                                container: 'body',
-	                                addMethod: 'append'
-	                            }
-	                        },
-	                        loggedOut: {
-	                            type: 'inline',
-	                            options: {
-	                                container: '.flittz-container',
-	                                addMethod: 'append'
-	                            }
-	                        },
-	                        auth: {
-	                            type: 'modal',
-	                            options: {}
-	                        }
-	                    },
-	                    onLogin: function (data) {
-	                        console.info('CLIENT.onLogin', data);
-	                    },
-	                    onAuthorized: function (data) {
-	                        //fired when user is authorized. (show content).
-	                        console.info('CLIENT.onAuthorized', data);
-		// TODO: make the third party paywall to show the article – it should either untrim hidden content, or not even show if the content is already shown;
-	                    },
-	                    onNotAuthorized: function (data) {
-	                        console.info('CLIENT.onNotAuthorized', data);
-			// TODO: make the third party paywall to show; 
-	                    },
-	                    onLoggedOut: function (data) {
-	                        console.info('CLIENT.onLoggedOut', data); // TODO: make the third party paywall to show; 
-	                    },
-	                    onPurchase: function (data) {
-	                        //fired when user purchases article.
-	                        console.info('CLIENT.onPurchase', data);
-			// TODO: make the third party paywall to untrim hidden content and close paywall 
-	                    },
-	                    silentmode: true
-	                });
-
-
+##Flittz Initialization Example:
+```javascript  
+mg2Flittz = Flittz.init({
+    content: {
+        title: $('.title-post h1').html(),
+        category: 'sports'
+    },
+    layouts: {
+        notPurchased: {
+            type: 'modal',
+            options: {}
+        },
+        hasPurchased: {
+            type: 'panel',
+            options: {
+                container: 'body',
+                addMethod: 'append'
+            }
+        },
+        loggedOut: {
+            type: 'inline',
+            options: {
+                container: '.flittz-container',
+                addMethod: 'append'
+            }
+        },
+        auth: {
+            type: 'modal',
+            options: {}
+        }
+    },
+    onLogin: function (data) {
+        console.info('CLIENT.onLogin', data);
+    },
+    onAuthorized: function (data) {
+        //fired when user is authorized. (show content).
+        console.info('CLIENT.onAuthorized', data);
+        // TODO: make the third party paywall to show the article – it should either untrim hidden content, or not even show if the content is already shown;
+    },
+    onNotAuthorized: function (data) {
+        console.info('CLIENT.onNotAuthorized', data);
+        // TODO: make the third party paywall to show; 
+    },
+    onLoggedOut: function (data) {
+        console.info('CLIENT.onLoggedOut', data); // TODO: make the third party paywall to show; 
+    },
+    onPurchase: function (data) {
+        //fired when user purchases article.
+        console.info('CLIENT.onPurchase', data);
+        // TODO: make the third party paywall to untrim hidden content and close paywall 
+    },
+    silentmode: true
+});
+```
 
