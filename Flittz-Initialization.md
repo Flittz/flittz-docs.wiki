@@ -91,5 +91,5 @@ cost: {
     display: '.25',
     token: 'tokenvalue'
 }
-```javascript
+```
 
