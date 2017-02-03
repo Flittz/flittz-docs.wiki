@@ -43,7 +43,7 @@ There are four types of user flows:
 Some layouts require options (labeled above) which will be an object with 2 parameters ‘container’ and ‘addMethod’. The container should be a jquery selector on where the UI should be added to. The ‘addMethod’ is either ‘append’ or ‘prepend’ which is how the UI will be added.  
 Example:  
 
-```
+```javascript
 layouts:{
     notPurchased: {
         type: 'inline',
