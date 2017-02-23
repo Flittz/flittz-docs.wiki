@@ -2,10 +2,10 @@ Note: These links go to our staging site. Our production environment will be pro
   
 CSS:  
 ```html
-<link rel="stylesheet" type="text/css" href="https://mg2-dev.azureedge.net/stage/1.1/Flittz.min.css" />  
+<link rel="stylesheet" type="text/css" href="https://mg2-dev.azureedge.net/stage/Flittz.min.css" />  
 ```
 Javascript Plugin:  
 ```html
-<script type="text/javascript" src="https://mg2-dev.azureedge.net/stage/1.1/Flittz.min.js" />
+<script type="text/javascript" src="https://mg2-dev.azureedge.net/stage/Flittz.min.js" />
 ```
 
