@@ -24,7 +24,7 @@ $(document).ready(function () {
                 //fired when user purchases article.
                 console.info('CLIENT.onPurchase', data);
             },
-            siteID: 123
+            siteId: 123
             environment: stage,
             silentMode: true,
             content: {
