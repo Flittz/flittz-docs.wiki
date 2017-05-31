@@ -25,7 +25,7 @@ $(document).ready(function () {
                 console.info('CLIENT.onPurchase', data);
             },
             siteId: 123
-            environment: stage,
+            environment: 'demo',
             silentMode: true,
             content: {
                 title: $('.title-post h1').html(),
