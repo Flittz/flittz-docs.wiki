@@ -11,13 +11,13 @@ var mg2Flittz = Flittz.init({
 });
 ```            
                         
-##onLogin _added: 1.0_  
+## onLogin _added: 1.0_  
 Fired after the user manually logs in  
 Parameters:  
 * Profile – The user data object for this user.  
 * Account – The account data for this user (optional)  
 
-##onLoggedIn _added: 1.0_  
+## onLoggedIn _added: 1.0_  
 This event fires when the user gets logged in via sso  
 Parameters:  
 * Profile – The user data object for this user.  
