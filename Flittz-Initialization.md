@@ -1,10 +1,10 @@
-#Initialization Settings
+# Initialization Settings
 There are a lot of different options to allow you to make Flittz yours. Below is a list of all the parameters that you can set upon initialization of Flittz.  
 
-##siteID  
+## siteID  
 This will be provided upon completion of the pre-implementation process and is required for Flittz to initialize.  
 
-##environment  
+## environment  
 Indicates which version of the admin your data will go in. Options are:  
 * ‘stage’ – used when testing a new implementation  
 * ‘preprod’ – used to mirror production and fix any bugs on production  
@@ -12,7 +12,7 @@ Indicates which version of the admin your data will go in. Options are:
 
 
 
-##content
+## content
 Tells the data collector what is the title and category of your article.  
 Example:  
 ```javascript
@@ -21,13 +21,13 @@ content: {
     category: [where on your site the category is]
 } 
 ```
-##callbacks
+## callbacks
 See events page for a list of all events you can register to.
 
-##debug
+## debug
 This will enable or disable debugging to the console. This should only be turned on if there are issues, since writing to the console can decrease performance. NOTE: This is only for debug messages, all errors and exceptions are written to the console regardless of this setting.  
 
-##layouts  
+## layouts  
 The layouts object sets which layout to use for each user flow. This allows you to mix layout types. For example, you can use an ‘inline’ layout for when a user is logged in, but not purchased and a ‘panel’ layout if they have purchased the article.  
 
 There are 3 types of layouts:  
@@ -72,7 +72,7 @@ layouts:{
 }
 ```
 
-##logLevel
+## logLevel
 This sets the level of debugging which will write to the console.  For initial testing we recommend to set this to ‘debug’ since this will give us the most information.  The levels below are described. Please note that choosing one level will also include all levels below it; for example ‘Info’ will also show ‘Warn’, ‘Error’ and ‘Fatal’.  
 * Debug: all messages are written to the console  
 * Info: Informational messages will show, this will mostly be data objects so you can inspect.   
@@ -80,10 +80,10 @@ This sets the level of debugging which will write to the console.  For initial t
 * Error: These are errors that will most likely cause the application to not work appropriately, but not always. For example, you will see this if a local storage for an expected item was not found. This wouldn’t cause a critical error because we would use the default value.  
 * Fatal: This is a critical error which means Flittz will not run correctly.
 
-##silentMode
+## silentMode
 If set to False Flittz will always show on your articles. If `silentMode` is true Flittz will be initialized, but no UI will not be displayed.  If you are using this set to true then you must use the `data-fz-btn="smartAuth"` data attribute on a button – This attribute will determine the appropriate action to first take (show login screen if not logged in or show buy screen if already logged in).   
 
-##cost
+## cost
 This will override the default cost of your article, which comes from the admin. Varying this value will allow you to do split testing on your article cost. Note that this object has two properties: _display_ and _token_. Display is what the user will see and should always be in your currency. The token is the cost token we will provide to you.   
 Example:  
 ```javascript
