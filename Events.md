@@ -23,39 +23,39 @@ Parameters:
 * Profile – The user data object for this user.  
 * Account – The account data for this user (optional)
 
-##onAuthorized _added: 1.0_
+## onAuthorized _added: 1.0_
 This event fires when a user has already purchased content with Flittz and is authorized to view it.  
 Parameters:  
 * Profile – The user data object for this user.
 * Account – The account data for this user (optional)
 * Purchase – the purchase object associated with the purchase of this content.
 
-##onNotAuthorized _added: 1.0_
+## onNotAuthorized _added: 1.0_
 Fired if the user is not authorized to view this content.  It will be fired if a user is not logged in as well as when the user is logged in and has not purchased content.  
 Parameters:  
 * Profile – The user data object for this user.
 * Account – The account data for this user (optional)
 
-##onCriticalError _added: 1.0_
+## onCriticalError _added: 1.0_
 Fired for any critical error.  
 Parameters:  
 * Profile – The user data object for this user. (optional)
 * Account – The account data for this user (optional)
 * Error – error object
 
-##onLogout _added: 1.0_
+## onLogout _added: 1.0_
 Fired when the user actually logs out.  
 Parameters:  
 * Profile – The user data object for this user.
 * Account – The account data for this user (optional)
 
-##onLoggedOut _added: 1.0_
+## onLoggedOut _added: 1.0_
 Fired when we first determine a user is logs out.  
 Parameters:  
 * Profile – The user data object for this user.
 * Account – The account data for this user (optional)
 
-##onLoginStatusChanged _added: 1.0_
+## onLoginStatusChanged _added: 1.0_
 Fired when we first determine a user is logs out.  
 Parameters:  
 * Source: ‘sso’ or ‘manual’
@@ -63,14 +63,14 @@ Parameters:
 * Profile – The user data object for this user.
 * Account – The account data for this user (optional)
 
-##onPurchase _added: 1.0_
+## onPurchase _added: 1.0_
 Fired at the time of purchase.  
 Parameters:  
 * Profile – The user data object for this user.
 * Account – The account data for this user (optional)
 * Purchase – the purchase object returned from the API
 
-##onPurchaseError _added: 1.0_
+## onPurchaseError _added: 1.0_
 Fired when a purchase does not go through. This could be because of a wrong pin, server error etc.  
 Parameters:  
 * Current USER data object
