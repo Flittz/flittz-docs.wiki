@@ -28,7 +28,7 @@ See events page for a list of all events you can register to.
 This will enable or disable debugging to the console. This should only be turned on if there are issues, since writing to the console can decrease performance. NOTE: This is only for debug messages, all errors and exceptions are written to the console regardless of this setting.  
 
 ## layouts  
-The layouts object sets which layout to use for each user flow. This allows you to mix layout types. For example, you can use an ‘inline’ layout for when a user is logged in, but not purchased and a ‘panel’ layout if they have purchased the article.  
+The layouts object sets which layout to use for each user flow. This allows you to mix layout types. For example, you can use an ‘inline’ layout for when a user is logged in, but not purchased and a ‘panel’ layout if they have purchased the article.  NOTE: Creation of a new account will always happen in a modal format to accommodate the required input fields.
 
 There are 3 types of layouts:  
 * inline: This will go inline with your content. (Requires additional options)  
