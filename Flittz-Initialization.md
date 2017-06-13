@@ -32,12 +32,12 @@ The layouts object sets which layout to use for each user flow. This allows you 
 
 There are 3 types of layouts:  
 * inline: This will go inline with your content. (Requires additional options)  
-* panel: This will appear to the left of your container and remain on the screen even as the user scrolls. (Requires additional options)  
+* panel: This will appear to the left of your container and remain on the screen even as the user scrolls. (Requires additional options)  Note: WE recommend only using this for hasPurchased and notPurchased user flow.
 * modal: Standard responsive modal.  
 
 There are four types of user flows:  
 * notPurchased – User is logged in, but has not purchased the content.  
-* purchased -  User is logged in and has purchased this content.  
+* hasPurchased -  User is logged in and has purchased this content.  
 * loggedOut - User is logged out.
 * Auth - The login/registration screen.  
 Some layouts require options (labeled above) which will be an object with 2 parameters ‘container’ and ‘addMethod’. The container should be a jquery selector on where the UI should be added to. The ‘addMethod’ is either ‘append’ or ‘prepend’ which is how the UI will be added.  
