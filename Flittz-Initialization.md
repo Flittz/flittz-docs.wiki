@@ -31,8 +31,8 @@ This will enable or disable debugging to the console. This should only be turned
 The layouts object sets which layout to use for each user flow. This allows you to mix layout types. For example, you can use an ‘inline’ layout for when a user is logged in, but not purchased and a ‘panel’ layout if they have purchased the article.  NOTE: Creation of a new account will always happen in a modal format to accommodate the required input fields.
 
 There are 3 types of layouts:  
-* inline: This will go inline with your content. (Requires additional options)  
-* panel: This will appear to the left of your container and remain on the screen even as the user scrolls. (Requires additional options)  Note: WE recommend only using this for hasPurchased and notPurchased user flow.
+* inline: This will go inline with your content. (Requires additional options)  Note: Please ensure that the container is large enough to display all information correctly.
+* panel: This will appear to the left of your container and remain on the screen even as the user scrolls. (Requires additional options)  Note: We recommend only using this for hasPurchased and notPurchased user flow as it is smaller then other layout options.
 * modal: Standard responsive modal.  
 
 There are four types of user flows:  
