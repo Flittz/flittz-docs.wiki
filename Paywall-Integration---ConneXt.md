@@ -1,25 +1,28 @@
 Integration with ConneXt
 If you’re using MG2’s ConneXt as your paywall provider, we’ve done the code work for you.   
 
-## Display Flittz 
+## Displaying Flittz
 ConneXt already has several templates that contain the proper data attribute to bring Flittz out of silent mode. If you want to add this ability to an area outside of ConneXt you should use the html tag attribute `data-fz-btn='smartAuth'`
 
-## Initialization Example  
+## Initialization Example
 
 ConneXt:
 
 ```javascript
 mg2Connext = Connext.init({
-    silentMode: true,
+    silentmode: true,
     siteCode: 'TNS',
+    environment: ENVIRONMENT,
     configCode: 'Flittz3',
+    attr: 'set1',
     debug: true,
+    integrateFlittz: true,
+
     onNoConfigSettingFound: function (e) {
         console.info('onNoConfigSettingFound.Callback', e);
     },
     onActionShow: function (e) {
         console.info('onActionShow.Callback', e);
-        Flittz.PushData(‘paywallReady’, {});
     },
     onActionHide: function (e) {
         console.info('onActionHide.Callback', e);
@@ -42,71 +45,118 @@ mg2Connext = Connext.init({
     onUserTokenSuccess: function (e) {
         console.info('onUserTokenSuccess.Callback', e);
     },
+    onUserTokenFailure: function (e) {
+        console.info('onUserTokenFailure.Callback', e);
+    },
+    onAuthorized: function (e) {
+        console.info('onAuthorized.Callback', e);
+    },
+    onNotAuthorized: function (e) {
+        console.info('onNotAuthorized.Callback', e);
+    },
+    onCheckAccessFailure: function (e) {
+        console.info('onCheckAccessFailure.Callback', e);
+    },
     onCriticalError: function (e) {
         console.info('onCriticalError.Callback', e);
     },
-    onInit: function (e) {}
-}); 
+    onFlittzButtonClick: function (e) {
+        console.info('onFlittzButtonClick', e);
+    },
+    onInit: function (e) {
+
+    }
+});
 ```
 
 Flittz:
 ```javascript
-mg2Flittz = Flittz.init({
-    content: {
-        title: $('.title-post h1').html(),
-        type: 'url',
-        category: $('.article-category span').html()
-    },
-    layouts: {
-        notPurchased: {
-            type: 'modal',
-            options: {}
+var Loader = Loader.init({
+    environment: ENVIRONMENT,
+    version: FLITTZ_VERSION,
+    demoSite: true,
+
+    initOptions: {
+        siteId: 8,
+        siteCode: 'dailynewspass',
+        environment: ENVIRONMENT,
+        silentMode: false,
+
+        content: {
+            title: $('.title-post h1').html(),
+            type: 'url'
         },
-        hasPurchased: {
-            type: 'panel',
-            options: {
-                container: 'body',
-                addMethod: 'append'
+
+        layouts: {
+            notPurchased: {
+                type: 'modal',
+                options: {}
+            },
+            hasPurchased: {
+                type: 'panel',
+                options: {
+                    container: 'body',
+                    addMethod: 'append'
+                }
+            },
+            loggedOut: {
+                type: 'inline',
+                options: {
+                    container: '.flittz-container',
+                    addMethod: 'append'
+                }
+            },
+            auth: {
+                type: 'modal',
+                options: {}
             }
         },
-        loggedOut: {
-            type: 'inline',
-            options: {
-                container: '.flittz-container',
-                addMethod: 'append'
+
+        onReady: function () {},
+
+        onLogin: function (data) {
+            console.info('CLIENT.onLogin', data);
+        },
+
+        onAuthorized: function (data) {
+            console.info('CLIENT.onAuthorized', data);
+            Connext.IntegrateProduct();
+        },
+
+        onNotAuthorized: function (data) {
+            console.info('CLIENT.onNotAuthorized', data);
+            Connext.Run();
+        },
+
+        onLoggedOut: function (data) {
+            console.info('CLIENT.onLoggedOut', data);
+        },
+
+        onPurchase: function (data) {
+            console.info('CLIENT.onPurchase', data);
+            Connext.IntegrateProduct();
+        },
+
+        PaywalIntegrationSettings: {
+            paywall: Connext,
+            hasAccessPaywallFunc: function() {
+                console.info('hasAccessPaywallFunc called');
+            },
+            noAccessPaywallFunc: function() {
+                console.info('noAccessPaywallFunc called');
             }
         },
-        auth: {
-            type: 'modal',
-            options: {}
+
+        runSettings: {
+            runPromise: deferred,
+            runOffset: 500,
+            onRunPromiseResolved: function() {
+                console.info('Promise resolved')
+            },
+            onRunPromiseRejected: function() {
+                console.info('Promise rejected');
+            }
         }
-    },
-    onLogin: function (data) {
-        console.info('CLIENT.onLogin', data);
-    },
-    onAuthorized: function (data) {
-        //fired when user is authorized. (show content)
-        console.info('CLIENT.onAuthorized', data);
-        // untrim hidden content and close paywall
-        Connext.ShowTrimmedContent();
-        Connext.CloseTemplates();
-    },
-    onNotAuthorized: function (data) {
-        console.info('CLIENT.onNotAuthorized', data);
-        // show paywall;
-        Connext.Run();
-    },
-    onLoggedOut: function (data) {
-        console.info('CLIENT.onLoggedOut', data);
-        // show paywall;
-        Connext.Run();
-    },
-    onPurchase: function (data) {
-        //fired when user purchases article.
-        console.info('CLIENT.onPurchase', data); // untrim hidden content and close paywall
-        Connext.ShowTrimmedContent();
-        Connext.CloseTemplates();
-    },
-    silentmode: true
+    }
 });
 ```

@@ -111,7 +111,7 @@ NOTE: using this option Paywall’s appropriate Show/Hide method call scripts ar
 To make Flittz work together with the Paywall, any button or link you wish to have bring Flittz out of silent mode (and therefore display the purchase or register option) should have the attribute `data-fz-btn='smartAuth'`.
 For example: `<a href="#"  data-fz-btn="smartAuth" class="any">Buy</a>`.
 
-Flittz was splitted in two parts: Loader and Plugin. Loader is responsible for determining where to download main Plugin from (based on environment, siteCode, version passed on Init options object). Plugin is responsible for all the rest Plugin logic.
+Flittz was splitted in two parts: Loader and Plugin. Loader is responsible for determining where to download main Plugin from (based on environment, siteCode, version passed on initOptions object). Plugin is responsible for all the rest Plugin logic.
 To the website from Now on we can include only PluginLoader.js.
 
 For more accurate control of Flittz Init process runSettings option was exposed. It is an object which have few options:
@@ -124,7 +124,7 @@ For more accurate control of Flittz Init process runSettings option was exposed.
 ## Loader Initialization example:
 ```javascript
 $(document).ready(function () {
-    var Loader= Loader.init({
+    var Loader = Loader.init({
         environment: ENVIRONMENT,
         version: FLITTZ_VERSION,
         demoSite: true,
