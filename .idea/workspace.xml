@@ -2,9 +2,7 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="7c181a36-4eca-4534-b71c-ec288df9d89e" name="Default" comment="">
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/.idea/workspace.xml" afterPath="$PROJECT_DIR$/.idea/workspace.xml" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/Paywall-Integration---3rd-party.md" afterPath="$PROJECT_DIR$/Paywall-Integration---3rd-party.md" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/Paywall-Integration---ConneXt.md" afterPath="$PROJECT_DIR$/Paywall-Integration---ConneXt.md" />
+      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/Initialization-Example.md" afterPath="$PROJECT_DIR$/Initialization-Example.md" />
     </list>
     <ignored path="$PROJECT_DIR$/.tmp/" />
     <ignored path="$PROJECT_DIR$/temp/" />
@@ -74,7 +72,7 @@
           <provider selected="true" editor-type-id="split-provider[text-editor;MarkdownPreviewEditor]">
             <state split_layout="SPLIT">
               <first_editor relative-caret-position="805">
-                <caret line="184" column="0" lean-forward="true" selection-start-line="126" selection-start-column="0" selection-end-line="184" selection-end-column="0" />
+                <caret line="184" column="0" lean-forward="false" selection-start-line="126" selection-start-column="0" selection-end-line="184" selection-end-column="0" />
                 <folding />
               </first_editor>
               <second_editor>
@@ -84,12 +82,27 @@
           </provider>
         </entry>
       </file>
-      <file leaf-file-name="Paywall-Integration---ConneXt.md" pinned="false" current-in-tab="true">
+      <file leaf-file-name="Paywall-Integration---ConneXt.md" pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/Paywall-Integration---ConneXt.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;MarkdownPreviewEditor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="377">
-                <caret line="133" column="0" lean-forward="true" selection-start-line="133" selection-start-column="0" selection-end-line="133" selection-end-column="0" />
+              <first_editor relative-caret-position="552">
+                <caret line="138" column="0" lean-forward="true" selection-start-line="73" selection-start-column="0" selection-end-line="138" selection-end-column="0" />
+                <folding />
+              </first_editor>
+              <second_editor>
+                <js_state />
+              </second_editor>
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="Initialization-Example.md" pinned="false" current-in-tab="true">
+        <entry file="file://$PROJECT_DIR$/Initialization-Example.md">
+          <provider selected="true" editor-type-id="split-provider[text-editor;MarkdownPreviewEditor]">
+            <state split_layout="SPLIT">
+              <first_editor relative-caret-position="690">
+                <caret line="66" column="13" lean-forward="true" selection-start-line="66" selection-start-column="13" selection-end-line="66" selection-end-column="13" />
                 <folding />
               </first_editor>
               <second_editor>
@@ -109,6 +122,7 @@
       <list>
         <option value="$PROJECT_DIR$/Paywall-Integration---3rd-party.md" />
         <option value="$PROJECT_DIR$/Paywall-Integration---ConneXt.md" />
+        <option value="$PROJECT_DIR$/Initialization-Example.md" />
       </list>
     </option>
   </component>
@@ -269,7 +283,7 @@
       <provider selected="true" editor-type-id="split-provider[text-editor;MarkdownPreviewEditor]">
         <state split_layout="SPLIT">
           <first_editor relative-caret-position="805">
-            <caret line="184" column="0" lean-forward="true" selection-start-line="126" selection-start-column="0" selection-end-line="184" selection-end-column="0" />
+            <caret line="184" column="0" lean-forward="false" selection-start-line="126" selection-start-column="0" selection-end-line="184" selection-end-column="0" />
             <folding />
           </first_editor>
           <second_editor>
@@ -281,8 +295,21 @@
     <entry file="file://$PROJECT_DIR$/Paywall-Integration---ConneXt.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;MarkdownPreviewEditor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="377">
-            <caret line="133" column="0" lean-forward="true" selection-start-line="133" selection-start-column="0" selection-end-line="133" selection-end-column="0" />
+          <first_editor relative-caret-position="552">
+            <caret line="138" column="0" lean-forward="true" selection-start-line="73" selection-start-column="0" selection-end-line="138" selection-end-column="0" />
+            <folding />
+          </first_editor>
+          <second_editor>
+            <js_state />
+          </second_editor>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/Initialization-Example.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;MarkdownPreviewEditor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="690">
+            <caret line="66" column="13" lean-forward="true" selection-start-line="66" selection-start-column="13" selection-end-line="66" selection-end-column="13" />
             <folding />
           </first_editor>
           <second_editor>
