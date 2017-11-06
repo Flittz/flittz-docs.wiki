@@ -91,7 +91,7 @@ only after they’ve been initialized (to do second option Paywall should be ini
 Also using this option Paywall’s Init and Recalculate method call scripts are required.
 
 #### Option D
-Paywall will be initialized on a page with defined appropriately Init options object PaywallIntegrationSettings.
+Paywall will be initialized on a page with defined appropriately initOptions object PaywallIntegrationSettings.
 
 PaywallIntegrationSettings has three properties:
 * `hasAccessPaywallFunc` – callback, which is called when onAuthorized event is fired (User has access to current article).

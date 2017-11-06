@@ -1,12 +1,32 @@
 You can use your own tracking software to track events in Flittz. All event listeners should be defined as callback functions in options object. All events return 1 argument which is an object with event specific data.  
 For example:   
 ```javascript
-var mg2Flittz = Flittz.init({
-    siteCode: 'XX',
-    configCode: 'CFG1',
-    onActionShow: function(e){
-    },
-    onActionHide: function(e){
+var Loader = Loader.init({
+    environment: ENVIRONMENT,
+    version: FLITTZ_VERSION,
+    demoSite: true,
+
+    initOptions: {
+        siteId: 8,
+        siteCode: 'dailynewspass',
+        environment: ENVIRONMENT,
+        silentMode: false,
+
+        onReady: function () {},
+
+        onLogin: function (data) {
+            console.info('CLIENT.onLogin', data);
+        },
+
+        onAuthorized: function (data) {
+            console.info('CLIENT.onAuthorized', data);
+            Connext.IntegrateProduct();
+        },
+
+        onNotAuthorized: function (data) {
+            console.info('CLIENT.onNotAuthorized', data);
+            Connext.Run();
+        },
     }
 });
 ```            
@@ -69,9 +89,14 @@ Parameters:
 * Profile – The user data object for this user.
 * Account – The account data for this user (optional)
 * Purchase – the purchase object returned from the API
+* OfferId - the id of current offer
 
 ## onPurchaseError _added: 1.0_
 Fired when a purchase does not go through. This could be because of a wrong pin, server error etc.  
 Parameters:  
 * Current USER data object
 * Current PURCHASE data object.
+
+## onRefund
+Fired when article was refunded
+* Account – The account data for this user

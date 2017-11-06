@@ -93,3 +93,51 @@ cost: {
 }
 ```
 
+## runSettings
+Is used for more accurate control of Flittz Init process. It is an object which have few options:
+
+* `runPromise` – 3rd-party Promise object, based on which Resolve/Reject Flittz should start. Is supposed to be used if we want Flittz to start after some initial process finished
+* `onRunPromiseResolved` - callback, which is called after runPromise was Resolved (by default internally Flittz.Run() is executed).
+* `onRunPromiseRejected` -  callback, which is called after runPromise was Rejected
+* `runOffset` - time offset in milliseconds after which Flittz will run in any case (in case if Promise for some reason did not finish it’s work)
+
+Example:
+```javascript
+runSettings: {
+    runPromise: deferred,
+    runOffset: 500,
+    onRunPromiseResolved: function() {
+        console.info('Promise resolved')
+    },
+    onRunPromiseRejected: function() {
+        console.info('Promise rejected');
+    }
+}
+```
+
+## PaywallIntegrationSettings
+Helps to integrate Flittz with any Paywall.
+
+PaywallIntegrationSettings has three properties:
+* `hasAccessPaywallFunc` – callback, which is called when onAuthorized event is fired (User has access to current article).
+* `noAccessPaywallFunc` - callback, which is called when onNotAuthorized event is fired (User does not have access to an article).
+* `paywall` – paywall object, must have property ‘displayName’ (name of paywall).
+
+First two properties are supposed to be used when Integration happens with unknown paywall (not a partner paywall). During Flittz Init process it will use Paywall’s appropriate methods to
+* either show up (when Flittz will determine that user does not have access to an article – noAccessPaywallFunc should be defined appropriately for this Paywall’s behavior)
+* or hide Paywall (when Flittz will determine that user has access to an article - hasAccessPaywallFunc should be defined appropriately for this Paywall’s behavior).
+
+Last property “paywall” is supposed to be used when Integration happens with known paywall (a partner paywall). In this case it will be enough to define only this property, Flittz will do all integration work for you.
+
+Example:
+```javascript
+PaywalIntegrationSettings: {
+    paywall: Connext,
+    hasAccessPaywallFunc: function() {
+        console.info('hasAccessPaywallFunc called');
+    },
+    noAccessPaywallFunc: function() {
+        console.info('noAccessPaywallFunc called');
+    }
+}
+```
