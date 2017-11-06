@@ -1,4 +1,4 @@
-#Integration with ConneXt
+Integration with ConneXt
 If you’re using MG2’s ConneXt as your paywall provider, we’ve done the code work for you.   
 
 ## Display Flittz 
