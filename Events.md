@@ -89,10 +89,10 @@ Parameters:
 * Profile – The user data object for this user.
 * Account – The account data for this user (optional)
 * Purchase – the purchase object returned from the API
-* OfferId - the id of current offer
+* OfferId - the id of purchased offer
 
 ## onPurchaseError _added: 1.0_
-Fired when a purchase does not go through. This could be because of a wrong pin, server error etc.  
+Fired when a purchase does not go through. This could be because of a wrong pin, server error etc.
 Parameters:  
 * Current USER data object
 * Current PURCHASE data object.
