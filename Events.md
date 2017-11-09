@@ -56,7 +56,9 @@ Parameters:
 
 
 ## onNotAuthorized _added: 1.0_
-Fired if the user is not authorized to view this content.  It will be fired if a user is not logged in as well as when the user is logged in and has not purchased content.  
+Fired if the user is not authorized to view this content.
+It will be fired if a user is not logged in as well as when the user is logged in and has not purchased content.
+Also it will send the price amount for the article to well known paywall, before paywall will be shown.
 
 Parameters:
 * Profile – The user data object for this user.
