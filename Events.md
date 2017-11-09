@@ -33,51 +33,62 @@ var Loader = Loader.init({
                         
 ## onLogin _added: 1.0_  
 Fired after the user manually logs in  
-Parameters:  
+
+Parameters:
 * Profile – The user data object for this user.  
 * Account – The account data for this user (optional)  
 
 ## onLoggedIn _added: 1.0_  
 This event fires when the user gets logged in via sso  
-Parameters:  
+
+Parameters:
 * Profile – The user data object for this user.  
 * Account – The account data for this user (optional)
 
 ## onAuthorized _added: 1.0_
 This event fires when a user has already purchased content with Flittz and is authorized to view it.  
-Parameters:  
+
+Parameters:
 * Profile – The user data object for this user.
 * Account – The account data for this user (optional)
-* Purchase – the purchase object associated with the purchase of this content.
+* Purchase – The purchase object associated with the purchase of this content.
+* OfferId – Id of the purchased offer.
+
 
 ## onNotAuthorized _added: 1.0_
 Fired if the user is not authorized to view this content.  It will be fired if a user is not logged in as well as when the user is logged in and has not purchased content.  
-Parameters:  
+
+Parameters:
 * Profile – The user data object for this user.
 * Account – The account data for this user (optional)
+* Offers – List of available offers for current article.
 
 ## onCriticalError _added: 1.0_
 Fired for any critical error.  
-Parameters:  
+
+Parameters:
 * Profile – The user data object for this user. (optional)
 * Account – The account data for this user (optional)
-* Error – error object
+* Error – Error object
 
 ## onLogout _added: 1.0_
 Fired when the user actually logs out.  
-Parameters:  
+
+Parameters:
 * Profile – The user data object for this user.
 * Account – The account data for this user (optional)
 
 ## onLoggedOut _added: 1.0_
 Fired when we first determine a user is logs out.  
-Parameters:  
+
+Parameters:
 * Profile – The user data object for this user.
 * Account – The account data for this user (optional)
 
 ## onLoginStatusChanged _added: 1.0_
 Fired when we first determine a user is logs out.  
-Parameters:  
+
+Parameters:
 * Source: ‘sso’ or ‘manual’
 * Status: ‘logged in’ or ‘logged out’
 * Profile – The user data object for this user.
@@ -85,18 +96,29 @@ Parameters:
 
 ## onPurchase _added: 1.0_
 Fired at the time of purchase.  
-Parameters:  
+
+Parameters:
 * Profile – The user data object for this user.
 * Account – The account data for this user (optional)
-* Purchase – the purchase object returned from the API
-* OfferId - the id of purchased offer
+* Purchase – The purchase object returned from the API
+* OfferId - The id of purchased offer
 
 ## onPurchaseError _added: 1.0_
 Fired when a purchase does not go through. This could be because of a wrong pin, server error etc.
-Parameters:  
+
+Parameters:
 * Current USER data object
 * Current PURCHASE data object.
 
 ## onRefund
 Fired when article was refunded
+
+Parameters
 * Account – The account data for this user
+
+## onArticleView
+Fired when article was refunded
+
+Parameters:
+* OfferId – The offer id of current article
+* SiteId – Current site id
