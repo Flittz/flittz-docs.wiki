@@ -52,7 +52,7 @@ Parameters:
 * Profile – The user data object for this user.
 * Account – The account data for this user (optional)
 * Purchase – The purchase object associated with the purchase of this content.
-* OfferId – Id of the purchased offer.
+* OfferId – Id of the purchased offer that authorised the view..
 
 
 ## onNotAuthorized _added: 1.0_
@@ -64,6 +64,7 @@ Parameters:
 * Profile – The user data object for this user.
 * Account – The account data for this user (optional)
 * Offers – List of available offers for current article.
+* reason - 'Not Logged In' - after user logged out or not logged in. 'Social Account' - If error occurred during social log in
 
 ## onCriticalError _added: 1.0_
 Fired for any critical error.  
@@ -103,23 +104,24 @@ Parameters:
 * Profile – The user data object for this user.
 * Account – The account data for this user (optional)
 * Purchase – The purchase object returned from the API
-* OfferId - The id of purchased offer
+* OfferId - Id of the purchased offer that authorised the view.
 
 ## onPurchaseError _added: 1.0_
 Fired when a purchase does not go through. This could be because of a wrong pin, server error etc.
 
 Parameters:
-* Current USER data object
-* Current PURCHASE data object.
+* User - Current USER data object
+* data - Current PURCHASE data object.
+* OfferId - The id of purchased offer. Id of the not purchased offer that authorised the view.
 
 ## onRefund
 Fired when article was refunded
 
 Parameters
-* Account – The account data for this user
+* User – The account data for this user
 
 ## onArticleView
-Fired when article was refunded
+This event fires when a user has already purchased content and is authorized to view it.
 
 Parameters:
 * OfferId – The offer id of current article

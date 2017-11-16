@@ -81,7 +81,7 @@ This sets the level of debugging which will write to the console.  For initial t
 * Fatal: This is a critical error which means Flittz will not run correctly.
 
 ## silentMode
-If set to False Flittz will always show on your articles. If `silentMode` is true Flittz will be initialized, but no UI will not be displayed.  If you are using this set to true then you must use the `data-fz-btn="smartAuth"` data attribute on a button – This attribute will determine the appropriate action to first take (show login screen if not logged in or show buy screen if already logged in).   
+If set to False Flittz will always show on your articles. If `silentMode` is true Flittz will be initialized, but no UI will be displayed.  If you are using this set to true then you must use the `data-fz-btn="smartAuth"` data attribute on a paywall buy- button. This attribute will determine the appropriate action to first take (show login screen if not logged in or show buy screen if already logged in).
 
 ## cost
 This will override the default cost of your article, which comes from the admin. Varying this value will allow you to do split testing on your article cost. Note that this object has two properties: _display_ and _token_. Display is what the user will see and should always be in your currency. The token is the cost token we will provide to you.   
@@ -131,7 +131,7 @@ Last property “paywall” is supposed to be used when Integration happens with
 
 Example:
 ```javascript
-PaywalIntegrationSettings: {
+PaywallIntegrationSettings: {
     paywall: Connext,
     hasAccessPaywallFunc: function() {
         console.info('hasAccessPaywallFunc called');
