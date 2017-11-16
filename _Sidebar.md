@@ -8,7 +8,7 @@
 
 [Paywall Integration ConneXt](https://github.com/Flittz/flittz-docs/wiki/Paywall-Integration---ConneXt) 
 
-[Paywall Integration 3rd party](https://github.com/Flittz/flittz-docs/wiki/Paywall-Integration---3rd-party) 
+[Paywall Integration 3rd party](https://github.com/Flittz/flittz-docs/wiki/Paywall-Integration-3rd-party) 
 
 [Technical Requirements](https://github.com/Flittz/flittz-docs/wiki/Technical-Requirements) 
 
