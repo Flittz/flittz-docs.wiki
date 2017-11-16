@@ -112,7 +112,7 @@ Fired when a purchase does not go through. This could be because of a wrong pin,
 Parameters:
 * User - Current USER data object
 * data - Current PURCHASE data object.
-* OfferId - The id of purchased offer. Id of the not purchased offer that authorised the view.
+* OfferId - Id of the not purchased offer that authorised the view.
 
 ## onRefund
 Fired when article was refunded
