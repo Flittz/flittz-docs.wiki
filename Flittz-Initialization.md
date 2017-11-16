@@ -10,8 +10,6 @@ Indicates which version of the admin your data will go in. Options are:
 * ‘preprod’ – used to mirror production and fix any bugs on production  
 * ‘prod’ – live version
 
-
-
 ## content
 Tells the data collector what is the title and category of your article.  
 Example:  
@@ -23,6 +21,12 @@ content: {
 ```
 ## callbacks
 See events page for a list of all events you can register to.
+
+## siteCode
+This will be provided upon completion of the pre-implementation process and is required for Flittz to initialize.
+
+## demoSite
+This option is used for developing purposes to prevent initializing Plugin on defined pages
 
 ## debug
 This will enable or disable debugging to the console. This should only be turned on if there are issues, since writing to the console can decrease performance. NOTE: This is only for debug messages, all errors and exceptions are written to the console regardless of this setting.  
@@ -142,6 +146,9 @@ PaywallIntegrationSettings: {
 }
 ```
 
+## Flittz Plugin Loader
+Flittz was splitted in two parts: Loader and Plugin. Loader is responsible for determining where to download main Plugin from (based on environment, siteCode, version passed on initOptions object). Plugin is responsible for all the rest Plugin logic.
+To the website from Now on we can include only PluginLoader.js.
 
 ## Flittz Initialization Example
 ```javascript
