@@ -1,4 +1,6 @@
-Note: These links go to our staging site. Our production environment will be provided to you as a part of the pre-implementation process.  
+Note: These links go to our staging site. Our production environment will be provided to you as a part of the pre-implementation process.
+
+Current version of Flittz Plugin is 1.9
   
 CSS:  
 ```html
@@ -10,6 +12,6 @@ Javascript Plugin:
 ```
 Plugin Loader:
 ```html
-<script type="text/javascript" src="https://mg2assetsdev.blob.core.windows.net/plugin/loader/PluginLoader.js" />
+<script type="text/javascript" src="https://mg2-dev.azureedge.net/PluginLoader.js" />
 ```
 
