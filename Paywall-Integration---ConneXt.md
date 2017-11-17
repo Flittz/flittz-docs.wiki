@@ -136,7 +136,7 @@ var Loader = Loader.init({
             Connext.IntegrateProduct();
         },
 
-        PaywalIntegrationSettings: {
+        PaywallIntegrationSettings: {
             paywall: Connext,
             hasAccessPaywallFunc: function() {
                 console.info('hasAccessPaywallFunc called');

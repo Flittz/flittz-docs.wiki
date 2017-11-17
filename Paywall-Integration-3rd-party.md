@@ -4,8 +4,8 @@ Before it is initialized  so that Flittz can communicate if the user should have
 You will also need to call `Flittz.PushData(‘paywallReady’, {});` when your paywall is shown. This will integrate your paywall into our analytics.
 
 ## Flittz + any third party paywall set up
-The easiest option provided to help integrate Flittz with any Paywall – we are exposing PaywallIntegrationSettings object inside Init options object.
-PaywallIntegrationSettings has three properties:
+The easiest option provided to help integrate Flittz with any Paywall – we are exposing `PaywallIntegrationSettings` object inside Init options object.
+`PaywallIntegrationSettings` has three properties:
 * `hasAccessPaywallFunc` – callback, which is called when onAuthorized event is fired (User has access to current article).
 * `noAccessPaywallFunc` - callback, which is called when onNotAuthorized event is fired (User does not have access to an article).
 * `paywall` – paywall object, must have property ‘displayName’ (name of paywall).
@@ -161,7 +161,7 @@ $(document).ready(function () {
                 Connext.IntegrateProduct();
             },
 
-            PaywalIntegrationSettings: {
+            PaywallIntegrationSettings: {
                 paywall: Connext,
                 hasAccessPaywallFunc: function() {
                     console.info('hasAccessPaywallFunc called');
