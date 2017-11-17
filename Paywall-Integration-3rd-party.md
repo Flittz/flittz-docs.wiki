@@ -132,7 +132,6 @@ $(document).ready(function () {
         demoSite: true,
 
         initOptions: {
-            siteId: 8,
             siteCode: 'dailynewspass',
             environment: ENVIRONMENT,
             silentMode: false,

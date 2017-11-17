@@ -77,7 +77,6 @@ var Loader = Loader.init({
     demoSite: true,
 
     initOptions: {
-        siteId: 8,
         siteCode: 'dailynewspass',
         environment: ENVIRONMENT,
         silentMode: false,
