@@ -1,9 +1,6 @@
 # Initialization Settings
 There are a lot of different options to allow you to make Flittz yours. Below is a list of all the parameters that you can set upon initialization of Flittz.  
 
-## siteID  
-This will be provided upon completion of the pre-implementation process and is required for Flittz to initialize.  
-
 ## environment  
 Indicates which version of the admin your data will go in. Options are:  
 * ‘stage’ – used when testing a new implementation  
@@ -159,7 +156,6 @@ $(document).ready(function () {
         demoSite: true,
 
         initOptions: {
-            siteId: 8,
             siteCode: 'dailynewspass',
             environment: ENVIRONMENT,
             silentMode: false,
