@@ -4,12 +4,10 @@ For example:
 var Loader = Loader.init({
     environment: ENVIRONMENT,
     version: FLITTZ_VERSION,
-    demoSite: true,
 
     initOptions: {
         siteCode: 'dailynewspass',
         environment: ENVIRONMENT,
-        silentMode: false,
 
         onReady: function () {},
 

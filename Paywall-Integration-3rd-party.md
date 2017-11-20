@@ -129,12 +129,31 @@ $(document).ready(function () {
     var Loader = Loader.init({
         environment: ENVIRONMENT,
         version: FLITTZ_VERSION,
-        demoSite: true,
 
         initOptions: {
             siteCode: 'dailynewspass',
             environment: ENVIRONMENT,
-            silentMode: false,
+
+            PaywallIntegrationSettings: {
+                paywall: Connext,
+                hasAccessPaywallFunc: function() {
+                    console.info('hasAccessPaywallFunc called');
+                },
+                noAccessPaywallFunc: function() {
+                    console.info('noAccessPaywallFunc called');
+                }
+            },
+
+            runSettings: {
+                runPromise: deferred,
+                runOffset: 500,
+                onRunPromiseResolved: function() {
+                    console.info('Promise resolved')
+                },
+                onRunPromiseRejected: function() {
+                    console.info('Promise rejected');
+                }
+            }
 
             onReady: function () {},
 
@@ -159,27 +178,6 @@ $(document).ready(function () {
             onPurchase: function (data) {
                 console.info('CLIENT.onPurchase', data);
                 Connext.IntegrateProduct();
-            },
-
-            PaywallIntegrationSettings: {
-                paywall: Connext,
-                hasAccessPaywallFunc: function() {
-                    console.info('hasAccessPaywallFunc called');
-                },
-                noAccessPaywallFunc: function() {
-                    console.info('noAccessPaywallFunc called');
-                }
-            },
-
-            runSettings: {
-                runPromise: deferred,
-                runOffset: 500,
-                onRunPromiseResolved: function() {
-                    console.info('Promise resolved')
-                },
-                onRunPromiseRejected: function() {
-                    console.info('Promise rejected');
-                }
             }
         }
     });
@@ -233,8 +231,7 @@ mg2Flittz = Flittz.init({
     },
     onPurchase: function (data) {
         console.info('CLIENT.onPurchase', data);
-    },
-    silentmode: true
+    }
 });
 ```
 

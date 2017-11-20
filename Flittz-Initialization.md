@@ -22,9 +22,6 @@ See events page for a list of all events you can register to.
 ## siteCode
 This will be provided upon completion of the pre-implementation process and is required for Flittz to initialize.
 
-## demoSite
-This option is used for developing purposes to prevent initializing Plugin on defined pages
-
 ## debug
 This will enable or disable debugging to the console. This should only be turned on if there are issues, since writing to the console can decrease performance. NOTE: This is only for debug messages, all errors and exceptions are written to the console regardless of this setting.  
 
@@ -153,12 +150,10 @@ $(document).ready(function () {
     var Loader = Loader.init({
         environment: ENVIRONMENT,
         version: FLITTZ_VERSION,
-        demoSite: true,
 
         initOptions: {
             siteCode: 'dailynewspass',
             environment: ENVIRONMENT,
-            silentMode: false,
 
             content: {
                 title: $('.title-post h1').html(),

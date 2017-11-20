@@ -74,12 +74,10 @@ Flittz:
 var Loader = Loader.init({
     environment: ENVIRONMENT,
     version: FLITTZ_VERSION,
-    demoSite: true,
 
     initOptions: {
         siteCode: 'dailynewspass',
         environment: ENVIRONMENT,
-        silentMode: false,
 
         content: {
             title: $('.title-post h1').html(),
@@ -111,6 +109,27 @@ var Loader = Loader.init({
             }
         },
 
+        PaywallIntegrationSettings: {
+            paywall: Connext,
+            hasAccessPaywallFunc: function() {
+                console.info('hasAccessPaywallFunc called');
+            },
+            noAccessPaywallFunc: function() {
+                console.info('noAccessPaywallFunc called');
+            }
+        },
+
+        runSettings: {
+            runPromise: deferred,
+            runOffset: 500,
+            onRunPromiseResolved: function() {
+                console.info('Promise resolved')
+            },
+            onRunPromiseRejected: function() {
+                console.info('Promise rejected');
+            }
+        },
+
         onReady: function () {},
 
         onLogin: function (data) {
@@ -134,27 +153,6 @@ var Loader = Loader.init({
         onPurchase: function (data) {
             console.info('CLIENT.onPurchase', data);
             Connext.IntegrateProduct();
-        },
-
-        PaywallIntegrationSettings: {
-            paywall: Connext,
-            hasAccessPaywallFunc: function() {
-                console.info('hasAccessPaywallFunc called');
-            },
-            noAccessPaywallFunc: function() {
-                console.info('noAccessPaywallFunc called');
-            }
-        },
-
-        runSettings: {
-            runPromise: deferred,
-            runOffset: 500,
-            onRunPromiseResolved: function() {
-                console.info('Promise resolved')
-            },
-            onRunPromiseRejected: function() {
-                console.info('Promise rejected');
-            }
         }
     }
 });
