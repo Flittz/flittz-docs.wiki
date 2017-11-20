@@ -131,7 +131,7 @@ $(document).ready(function () {
         version: FLITTZ_VERSION,
 
         initOptions: {
-            siteCode: 'dailynewspass',
+            siteCode: SITECODE,
             environment: ENVIRONMENT,
 
             PaywallIntegrationSettings: {

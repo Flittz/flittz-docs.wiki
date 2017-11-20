@@ -12,6 +12,6 @@ Javascript Plugin:
 ```
 Plugin Loader:
 ```html
-<script type="text/javascript" src="https://mg2-dev.azureedge.net/PluginLoader.js" />
+<script type="text/javascript" src="https://mg2-dev.azureedge.net/PluginLoader.min.js" />
 ```
 

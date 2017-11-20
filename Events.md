@@ -6,7 +6,7 @@ var Loader = Loader.init({
     version: FLITTZ_VERSION,
 
     initOptions: {
-        siteCode: 'dailynewspass',
+        siteCode: SITECODE,
         environment: ENVIRONMENT,
 
         onReady: function () {},
