@@ -11,9 +11,9 @@ ConneXt:
 ```javascript
 mg2Connext = Connext.init({
     silentmode: true,
-    siteCode: 'TNS',
+    siteCode: 'CODE1',
     environment: ENVIRONMENT,
-    configCode: 'Flittz3',
+    configCode: 'Config1',
     attr: 'set1',
     debug: true,
     integrateFlittz: true,
