@@ -144,17 +144,6 @@ $(document).ready(function () {
                 }
             },
 
-            runSettings: {
-                runPromise: deferred,
-                runOffset: 500,
-                onRunPromiseResolved: function() {
-                    console.info('Promise resolved')
-                },
-                onRunPromiseRejected: function() {
-                    console.info('Promise rejected');
-                }
-            }
-
             onReady: function () {},
 
             onLogin: function (data) {
