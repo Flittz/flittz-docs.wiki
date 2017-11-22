@@ -10,12 +10,12 @@ ConneXt:
 
 ```javascript
 mg2Connext = Connext.init({
-    silentmode: true,
-    siteCode: 'CODE1',
+    silentmode: true,	    //if Flittz intregration enabled
+    siteCode: 'SITECODE',
     environment: ENVIRONMENT,
-    configCode: 'Config1',
+    configCode: 'CONFIGCODE',
     attr: 'set1',
-    debug: true,
+    debug: true,	    //if you want to show debug panel and enable console logging
     integrateFlittz: true,
 
     onNoConfigSettingFound: function (e) {
@@ -78,6 +78,7 @@ var Loader = Loader.init({
     initOptions: {
         siteCode: SITECODE,
         environment: ENVIRONMENT,
+        debug: true,	          // If you want to show debug panel and enable console logging
 
         content: {
             title: $('.title-post h1').html(),
