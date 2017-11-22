@@ -106,19 +106,6 @@ Last property “paywall” is supposed to be used when Integration happens with
 
 NOTE: using this option Paywall’s appropriate Show/Hide method call scripts are required.
 
-
-#### Option E
-Flittz was splitted in two parts: Loader and Plugin. Loader is responsible for determining where to download main Plugin from (based on environment, siteCode, version passed on initOptions object). Plugin is responsible for all the rest Plugin logic.
-To the website from Now on we can include only PluginLoader.js.
-
-For more accurate control of Flittz Init process runSettings option was exposed. It is an object which have few options:
-
-* `runPromise` – 3rd-party Promise object, based on which Resolve/Reject Flittz should start. Is supposed to be used if we want Flittz to start after some initial process finished
-* `onRunPromiseResolved` - callback, which is called after runPromise was Resolved (by default internally Flittz.Run() is executed).
-* `onRunPromiseRejected` -  callback, which is called after runPromise was Rejected
-* `runOffset` -  time offset in milliseconds after which Flittz will run in any case (in case if Promise for some reason did not finish it’s work)
-
-
 ## Displaying Flittz
 To make Flittz work together with the Paywall, any button or link you wish to have bring Flittz out of silent mode (and therefore display the purchase or register option) should have the attribute `data-fz-btn='smartAuth'`.
 For example: `<a href="#"  data-fz-btn="smartAuth" class="any">Buy</a>`.

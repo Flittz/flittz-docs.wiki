@@ -144,6 +144,14 @@ PaywallIntegrationSettings: {
 Flittz was splitted in two parts: Loader and Plugin. Loader is responsible for determining where to download main Plugin from (based on environment, siteCode, version passed on initOptions object). Plugin is responsible for all the rest Plugin logic.
 To the website from Now on we can include only PluginLoader.js.
 
+For more accurate control of Flittz Init process runSettings option was exposed. It is an object which have few options:
+
+* `runPromise` – 3rd-party Promise object, based on which Resolve/Reject Flittz should start. Is supposed to be used if we want Flittz to start after some initial process finished
+* `onRunPromiseResolved` - callback, which is called after runPromise was Resolved (by default internally Flittz.Run() is executed).
+* `onRunPromiseRejected` -  callback, which is called after runPromise was Rejected
+* `runOffset` -  time offset in milliseconds after which Flittz will run in any case (in case if Promise for some reason did not finish it’s work)
+
+
 ## Flittz Initialization Example
 ```javascript
 $(document).ready(function () {
