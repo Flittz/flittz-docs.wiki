@@ -10,7 +10,6 @@ ConneXt:
 
 ```javascript
 mg2Connext = Connext.init({
-    silentmode: true,	    //if Flittz intregration enabled
     siteCode: 'SITECODE',
     environment: ENVIRONMENT,
     configCode: 'CONFIGCODE',

@@ -62,6 +62,7 @@ Parameters:
 * Account – The account data for this user (optional)
 * Offers – List of available offers for current article.
 * reason - 'Not Logged In' - after user logged out or not logged in. 'Social Account' - If error occurred during social log in
+* ArticlePrice - The article price
 
 ## onCriticalError _added: 1.0_
 Fired for any critical error.  
@@ -115,7 +116,8 @@ Parameters:
 Fired when article was refunded
 
 Parameters
-* User – The account data for this user
+* User – The account data for this user,
+* Article - The information about article
 
 ## onArticleView
 This event fires when a user has already purchased content and is authorized to view it.
@@ -123,3 +125,4 @@ This event fires when a user has already purchased content and is authorized to 
 Parameters:
 * OfferId – The offer id of current article
 * SiteId – Current site id
+* Article - The information about article

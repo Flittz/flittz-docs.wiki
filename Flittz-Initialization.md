@@ -162,6 +162,7 @@ $(document).ready(function () {
         initOptions: {
             siteCode: SITECODE,
             environment: ENVIRONMENT,
+            debug: true,               // If you want to show debug panel and enable console logging
 
             content: {
                 title: $('.title-post h1').html(),
@@ -201,12 +202,10 @@ $(document).ready(function () {
 
             onAuthorized: function (data) {
                 console.info('CLIENT.onAuthorized', data);
-                Connext.IntegrateProduct();
             },
 
             onNotAuthorized: function (data) {
                 console.info('CLIENT.onNotAuthorized', data);
-                Connext.Run();
             },
 
             onLoggedOut: function (data) {
@@ -215,7 +214,6 @@ $(document).ready(function () {
 
             onPurchase: function (data) {
                 console.info('CLIENT.onPurchase', data);
-                Connext.IntegrateProduct();
             }
         }
     });
