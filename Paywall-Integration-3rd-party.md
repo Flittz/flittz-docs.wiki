@@ -120,9 +120,10 @@ $(document).ready(function () {
         initOptions: {
             siteCode: SITECODE,
             environment: ENVIRONMENT,
+            debug: true,	            //if you want to show debug panel and enable console logging
 
             PaywallIntegrationSettings: {
-                paywall: Connext,
+                paywall: THIRD_PARTY_PAYWALL_NAME,
                 hasAccessPaywallFunc: function() {
                     console.info('hasAccessPaywallFunc called');
                 },
@@ -139,12 +140,12 @@ $(document).ready(function () {
 
             onAuthorized: function (data) {
                 console.info('CLIENT.onAuthorized', data);
-                Connext.IntegrateProduct();
+                //TODO: Paywall method to show trimmed content
             },
 
             onNotAuthorized: function (data) {
                 console.info('CLIENT.onNotAuthorized', data);
-                Connext.Run();
+                //TODO: Paywall method to show up
             },
 
             onLoggedOut: function (data) {
@@ -153,7 +154,7 @@ $(document).ready(function () {
 
             onPurchase: function (data) {
                 console.info('CLIENT.onPurchase', data);
-                Connext.IntegrateProduct();
+                //TODO: Paywall method to show trimmed content
             }
         }
     });

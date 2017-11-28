@@ -10,11 +10,11 @@ ConneXt:
 
 ```javascript
 mg2Connext = Connext.init({
-    siteCode: 'SITECODE',
+    siteCode: SITECODE,
     environment: ENVIRONMENT,
-    configCode: 'CONFIGCODE',
-    attr: 'set1',
-    debug: true,	    //if you want to show debug panel and enable console logging
+    configCode: CONFIGCODE,   // It's not required, verify with MG2 whether need to define it
+    attr: set1,               // It's not required, verify with MG2 whether need to define it
+    debug: true,	    // if you want to show debug panel and enable console logging
     integrateFlittz: true,
 
     onNoConfigSettingFound: function (e) {
