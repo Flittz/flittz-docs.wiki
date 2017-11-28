@@ -1,10 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="7c181a36-4eca-4534-b71c-ec288df9d89e" name="Default" comment="">
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/Paywall-Integration---ConneXt.md" afterPath="$PROJECT_DIR$/Paywall-Integration---ConneXt.md" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/Paywall-Integration-3rd-party.md" afterPath="$PROJECT_DIR$/Paywall-Integration-3rd-party.md" />
-    </list>
+    <list default="true" id="7c181a36-4eca-4534-b71c-ec288df9d89e" name="Default" comment="" />
     <ignored path="$PROJECT_DIR$/.tmp/" />
     <ignored path="$PROJECT_DIR$/temp/" />
     <ignored path="$PROJECT_DIR$/tmp/" />
@@ -23,12 +20,12 @@
   </component>
   <component name="FileEditorManager">
     <leaf SIDE_TABS_SIZE_LIMIT_KEY="300">
-      <file leaf-file-name="Paywall-Integration---ConneXt.md" pinned="false" current-in-tab="true">
+      <file leaf-file-name="Paywall-Integration---ConneXt.md" pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/Paywall-Integration---ConneXt.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;MarkdownPreviewEditor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="459">
-                <caret line="96" column="17" lean-forward="true" selection-start-line="96" selection-start-column="17" selection-end-line="96" selection-end-column="17" />
+              <first_editor relative-caret-position="578">
+                <caret line="112" column="29" lean-forward="false" selection-start-line="112" selection-start-column="29" selection-end-line="112" selection-end-column="29" />
                 <folding />
               </first_editor>
               <second_editor>
@@ -38,12 +35,12 @@
           </provider>
         </entry>
       </file>
-      <file leaf-file-name="Flittz-Initialization.md" pinned="false" current-in-tab="false">
+      <file leaf-file-name="Flittz-Initialization.md" pinned="false" current-in-tab="true">
         <entry file="file://$PROJECT_DIR$/Flittz-Initialization.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;MarkdownPreviewEditor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="595">
-                <caret line="164" column="19" lean-forward="false" selection-start-line="164" selection-start-column="19" selection-end-line="164" selection-end-column="19" />
+              <first_editor relative-caret-position="-136">
+                <caret line="148" column="65" lean-forward="false" selection-start-line="148" selection-start-column="58" selection-end-line="148" selection-end-column="65" />
                 <folding />
               </first_editor>
               <second_editor>
@@ -57,8 +54,8 @@
         <entry file="file://$PROJECT_DIR$/Paywall-Integration-3rd-party.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;MarkdownPreviewEditor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="476">
-                <caret line="142" column="60" lean-forward="false" selection-start-line="142" selection-start-column="60" selection-end-line="142" selection-end-column="60" />
+              <first_editor relative-caret-position="187">
+                <caret line="125" column="49" lean-forward="false" selection-start-line="125" selection-start-column="25" selection-end-line="125" selection-end-column="49" />
                 <folding />
               </first_editor>
               <second_editor>
@@ -638,19 +635,6 @@
     </entry>
     <entry file="file://$PROJECT_DIR$/Initialization-Example.md" />
     <entry file="file://$PROJECT_DIR$/Paywall-Integration---3rd-party.md" />
-    <entry file="file://$PROJECT_DIR$/Paywall-Integration-3rd-party.md">
-      <provider selected="true" editor-type-id="split-provider[text-editor;MarkdownPreviewEditor]">
-        <state split_layout="SPLIT">
-          <first_editor relative-caret-position="476">
-            <caret line="142" column="60" lean-forward="false" selection-start-line="142" selection-start-column="60" selection-end-line="142" selection-end-column="60" />
-            <folding />
-          </first_editor>
-          <second_editor>
-            <js_state />
-          </second_editor>
-        </state>
-      </provider>
-    </entry>
     <entry file="file://$PROJECT_DIR$/Introduction-to-Flittz.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;MarkdownPreviewEditor]">
         <state split_layout="SPLIT">
@@ -735,11 +719,11 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/Flittz-Initialization.md">
+    <entry file="file://$PROJECT_DIR$/Paywall-Integration---ConneXt.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;MarkdownPreviewEditor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="595">
-            <caret line="164" column="19" lean-forward="false" selection-start-line="164" selection-start-column="19" selection-end-line="164" selection-end-column="19" />
+          <first_editor relative-caret-position="578">
+            <caret line="112" column="29" lean-forward="false" selection-start-line="112" selection-start-column="29" selection-end-line="112" selection-end-column="29" />
             <folding />
           </first_editor>
           <second_editor>
@@ -748,11 +732,24 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/Paywall-Integration---ConneXt.md">
+    <entry file="file://$PROJECT_DIR$/Paywall-Integration-3rd-party.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;MarkdownPreviewEditor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="459">
-            <caret line="96" column="17" lean-forward="true" selection-start-line="96" selection-start-column="17" selection-end-line="96" selection-end-column="17" />
+          <first_editor relative-caret-position="187">
+            <caret line="125" column="49" lean-forward="false" selection-start-line="125" selection-start-column="25" selection-end-line="125" selection-end-column="49" />
+            <folding />
+          </first_editor>
+          <second_editor>
+            <js_state />
+          </second_editor>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/Flittz-Initialization.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;MarkdownPreviewEditor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="-136">
+            <caret line="148" column="65" lean-forward="false" selection-start-line="148" selection-start-column="58" selection-end-line="148" selection-end-column="65" />
             <folding />
           </first_editor>
           <second_editor>
