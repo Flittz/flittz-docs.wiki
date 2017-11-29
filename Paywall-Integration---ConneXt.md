@@ -70,7 +70,7 @@ mg2Connext = Connext.init({
 
 Flittz:
 ```javascript
-var Loader = Loader.init({
+var mg2FlittzLoader = FlittzLoader.init({
     environment: ENVIRONMENT,
     version: FLITTZ_VERSION,
 
