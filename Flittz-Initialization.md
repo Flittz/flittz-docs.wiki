@@ -155,7 +155,7 @@ For more accurate control of Flittz Init process runSettings option was exposed.
 ## Flittz Initialization Example
 ```javascript
 $(document).ready(function () {
-    var Loader = Loader.init({
+    var mg2FlittzLoader = FlittzLoader.init({
         environment: ENVIRONMENT,
         version: FLITTZ_VERSION,
 
