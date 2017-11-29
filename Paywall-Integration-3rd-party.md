@@ -113,7 +113,7 @@ For example: `<a href="#"  data-fz-btn="smartAuth" class="any">Buy</a>`.
 ## Loader Initialization example:
 ```javascript
 $(document).ready(function () {
-    var Loader = Loader.init({
+    var mg2FlittzLoader = FlittzLoader.init({
         environment: ENVIRONMENT,
         version: FLITTZ_VERSION,
 
