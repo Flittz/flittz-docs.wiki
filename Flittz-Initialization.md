@@ -200,6 +200,22 @@ $(document).ready(function () {
                 console.info('CLIENT.onLogin', data);
             },
 
+            onLoggedIn: function (data) {
+                console.info('CLIENT.onLoggedIn', data);
+            },
+
+            onLoginStatusChanged: function (data) {
+                console.info('CLIENT.onLoginStatusChanged', data);
+            },
+
+            onLogout: function (data) {
+                console.info('CLIENT.onLogout', data);
+            },
+            
+            onLoggedOut: function (data) {
+                console.info('CLIENT.onLoggedOut', data);
+            },
+
             onAuthorized: function (data) {
                 console.info('CLIENT.onAuthorized', data);
             },
@@ -208,13 +224,25 @@ $(document).ready(function () {
                 console.info('CLIENT.onNotAuthorized', data);
             },
 
-            onLoggedOut: function (data) {
-                console.info('CLIENT.onLoggedOut', data);
+            onArticleView: function (data) {
+                console.info('CLIENT.onArticleView', data);
             },
 
             onPurchase: function (data) {
                 console.info('CLIENT.onPurchase', data);
-            }
+            },		
+
+            onPurchaseError: function (data) {
+                console.info('CLIENT.onPurchaseError', data);
+            },		
+
+            onRefund: function (data) {
+                console.info('CLIENT.onRefund', data);
+            },		
+
+            onCriticalError: function (data) {
+                console.info('CLIENT.onCriticalError', data);
+            }	
         }
     });
 
