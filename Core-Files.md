@@ -1,8 +1,8 @@
 Note: These links lead to our staging site. Our production environment links will be provided to you as a part of the pre-implementation process.
 
-Note: On your website you can reference either both links Flittz.min.css and Flittz.min.js, OR just one link to PluginLoader.min.js
-
 Current version of Flittz Plugin is 1.9
+
+Note: On your website you can reference either both links Flittz.min.css and Flittz.min.js, OR just one link to PluginLoader.min.js
   
 CSS:  
 ```html
