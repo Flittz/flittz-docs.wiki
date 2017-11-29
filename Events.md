@@ -1,7 +1,7 @@
 You can use your own tracking software to track events in Flittz. All event listeners should be defined as callback functions in options object. All events return 1 argument which is an object with event specific data.  
 For example:   
 ```javascript
-var Loader = Loader.init({
+var mg2FlittzLoader = FlittzLoader.init({
     environment: ENVIRONMENT,
     version: FLITTZ_VERSION,
 
