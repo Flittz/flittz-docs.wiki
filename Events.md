@@ -27,7 +27,16 @@ var mg2FlittzLoader = FlittzLoader.init({
     }
 });
 ```            
-                        
+
+## onReady _added: 1.0_
+Fired when Plugin is ready/not ready to authorize user
+
+Parameters:
+* Status
+
+## onAuthTokenExpired _added: 1.0_
+Fired after authentication token was expired
+
 ## onLogin _added: 1.0_  
 Fired after the user manually logs in  
 
@@ -50,7 +59,6 @@ Parameters:
 * Account – The account data for this user (optional)
 * Purchase – The purchase object associated with the purchase of this content.
 * OfferId – Id of the purchased offer that authorised the view..
-
 
 ## onNotAuthorized _added: 1.0_
 Fired if the user is not authorized to view this content.
@@ -86,15 +94,6 @@ Parameters:
 * Profile – The user data object for this user.
 * Account – The account data for this user (optional)
 
-## onLoginStatusChanged _added: 1.0_
-Fired when we first determine a user is logs out.  
-
-Parameters:
-* Source: ‘sso’ or ‘manual’
-* Status: ‘logged in’ or ‘logged out’
-* Profile – The user data object for this user.
-* Account – The account data for this user (optional)
-
 ## onPurchase _added: 1.0_
 Fired at the time of purchase.  
 
@@ -112,10 +111,25 @@ Parameters:
 * data - Current PURCHASE data object.
 * OfferId - Id of the not purchased offer that authorised the view.
 
+## onContentRated
+Fired after article was rated by user
+
+Parameters:
+* User – The account data for this user,
+* Rating - Rating supplied for article by current user
+
 ## onRefund
 Fired when article was refunded
 
-Parameters
+Parameters:
+* User – The account data for this user,
+* Article - The information about article
+
+## onRefundError
+Fired if refund error was occured
+
+Parameters:
+* Error - Refund error message
 * User – The account data for this user,
 * Article - The information about article
 
