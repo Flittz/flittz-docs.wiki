@@ -145,10 +145,6 @@ mg2Connext = Connext.init({
         console.info('onNotAuthorized.Callback', e);
     },
 
-    onHasAccess: function (e) {
-        console.info('onHasAccess.Callback', e);
-    },
-
     onCriticalError: function (e) {
         console.info('onCriticalError.Callback', e);
     }

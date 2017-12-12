@@ -2,7 +2,6 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="7c181a36-4eca-4534-b71c-ec288df9d89e" name="Default" comment="">
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/.idea/workspace.xml" afterPath="$PROJECT_DIR$/.idea/workspace.xml" />
       <change type="MODIFICATION" beforePath="$PROJECT_DIR$/Paywall-Integration---ConneXt.md" afterPath="$PROJECT_DIR$/Paywall-Integration---ConneXt.md" />
     </list>
     <ignored path="$PROJECT_DIR$/.tmp/" />
@@ -27,8 +26,8 @@
         <entry file="file://$PROJECT_DIR$/Paywall-Integration---ConneXt.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;MarkdownPreviewEditor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="544">
-                <caret line="152" column="35" lean-forward="false" selection-start-line="152" selection-start-column="35" selection-end-line="152" selection-end-column="35" />
+              <first_editor relative-caret-position="367">
+                <caret line="127" column="24" lean-forward="false" selection-start-line="127" selection-start-column="4" selection-end-line="127" selection-end-column="24" />
                 <folding />
               </first_editor>
               <second_editor>
@@ -62,6 +61,7 @@
       <find>If you are using this set to true</find>
       <find>If you are using this set to true then you must use the data</find>
       <find>onAuthorized</find>
+      <find>onHasAccess</find>
     </findStrings>
   </component>
   <component name="Git.Settings">
@@ -107,6 +107,7 @@
       <foldersAlwaysOnTop value="true" />
     </navigator>
     <panes>
+      <pane id="Scope" />
       <pane id="ProjectPane">
         <subPane>
           <expand>
@@ -118,7 +119,6 @@
           <select />
         </subPane>
       </pane>
-      <pane id="Scope" />
       <pane id="Scratches" />
     </panes>
   </component>
@@ -762,8 +762,8 @@
     <entry file="file://$PROJECT_DIR$/Paywall-Integration---ConneXt.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;MarkdownPreviewEditor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="544">
-            <caret line="152" column="35" lean-forward="false" selection-start-line="152" selection-start-column="35" selection-end-line="152" selection-end-column="35" />
+          <first_editor relative-caret-position="367">
+            <caret line="127" column="24" lean-forward="false" selection-start-line="127" selection-start-column="4" selection-end-line="127" selection-end-column="24" />
             <folding />
           </first_editor>
           <second_editor>
