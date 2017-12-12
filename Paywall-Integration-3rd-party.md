@@ -132,10 +132,28 @@ $(document).ready(function () {
                 }
             },
 
-            onReady: function () {},
+            onReady: function (data) {
+                console.info('CLIENT.onReady', data);
+            },
+
+            onAuthTokenExpired: function (message) {
+                console.info('CLIENT.onAuthTokenExpired', message);
+            },
 
             onLogin: function (data) {
                 console.info('CLIENT.onLogin', data);
+            },
+
+            onLoggedIn: function (data) {
+                console.info('CLIENT.onLoggedIn', data);
+            },
+
+            onLogout: function (data) {
+                console.info('CLIENT.onLogout', data);
+            },
+
+            onLoggedOut: function (data) {
+                console.info('CLIENT.onLoggedOut', data);
             },
 
             onAuthorized: function (data) {
@@ -148,13 +166,33 @@ $(document).ready(function () {
                 //TODO: Paywall method to show up
             },
 
-            onLoggedOut: function (data) {
-                console.info('CLIENT.onLoggedOut', data);
+            onArticleView: function (data) {
+                console.info('CLIENT.onArticleView', data);
             },
 
             onPurchase: function (data) {
                 console.info('CLIENT.onPurchase', data);
                 //TODO: Paywall method to show trimmed content
+            },
+
+            onPurchaseError: function (data) {
+                console.info('CLIENT.onPurchaseError', data);
+            },
+
+            onContentRated: function (data) {
+                console.info('CLIENT.onContentRated', data);
+            },
+
+            onRefund: function (data) {
+                console.info('CLIENT.onRefund', data);
+            },
+
+            onRefundError: function (data) {
+                console.info('CLIENT.onRefundError', data);
+            },
+
+            onCriticalError: function (data) {
+                console.info('CLIENT.onCriticalError', data);
             }
         }
     });
