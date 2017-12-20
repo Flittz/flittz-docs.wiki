@@ -31,12 +31,8 @@ The layouts object sets which layout to use for each user flow. This allows you 
 There are 3 types of layouts:  
 * inline: This will go inline with your content. (Requires additional options)  
 Note: Please ensure that the container is large enough to display all information correctly.
-* panel: This will appear to the left of your container and remain on the screen even as the user scrolls. Requires additional options:
-        options: {
-            container: '#fz-inline-test',
-            addMethod: 'append'
-        }
-Note: We recommend only using this for hasPurchased and notPurchased user flow as it is smaller then other layout options.
+* panel: This will appear to the left of your container and remain on the screen even as the user scrolls. Requires additional options: options: {container: '#fz-inline-test', addMethod: 'append'}
+Note: We recommend only using this for hasPurchased user flow as it is smaller than other layout options.
 * modal: Standard responsive modal.  
 
 There are four types of user flows:  
